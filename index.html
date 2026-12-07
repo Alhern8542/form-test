@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Form Test — Da-Stuff Web Design</title>
+<style>
+  body { font-family: Georgia, serif; background: #F8F1E3; color: #2A1A10; margin: 0; padding: 24px; }
+  .card { max-width: 480px; margin: 40px auto; background: #fff; border: 2px solid #004658; border-radius: 12px; padding: 28px; }
+  h1 { color: #004658; font-size: 24px; margin: 0 0 6px; }
+  p { margin: 0 0 20px; font-size: 15px; }
+  label { display: block; font-size: 14px; margin: 14px 0 4px; font-weight: bold; }
+  input, select, textarea { width: 100%; box-sizing: border-box; padding: 10px; font-size: 16px; border: 1px solid #999; border-radius: 6px; font-family: inherit; }
+  textarea { min-height: 90px; }
+  button { margin-top: 20px; width: 100%; padding: 14px; font-size: 17px; font-weight: bold; color: #fff; background: #004658; border: none; border-radius: 8px; cursor: pointer; }
+</style>
+</head>
+<body>
+<div class="card">
+  <h1>Request a quote</h1>
+  <p>Test form for the web design service — submissions go to Al by email.</p>
+  <form action="https://formsubmit.co/alhern8542@gmail.com" method="POST">
+    <input type="hidden" name="_subject" value="Form test — Da-Stuff web design">
+    <input type="hidden" name="_captcha" value="false">
+    <input type="hidden" name="_template" value="table">
+    <label for="name">Name</label>
+    <input type="text" id="name" name="name" required>
+    <label for="phone">Phone</label>
+    <input type="tel" id="phone" name="phone">
+    <label for="email">Email</label>
+    <input type="email" id="email" name="email" required>
+    <label for="service">Service needed</label>
+    <select id="service" name="service">
+      <option>Lawn care</option>
+      <option>Snow removal</option>
+      <option>Home repair</option>
+      <option>Other</option>
+    </select>
+    <label for="message">Message</label>
+    <textarea id="message" name="message" required>Test message — please ignore.</textarea>
+    <button type="submit">Send test message</button>
+  </form>
+</div>
+</body>
+</html>
